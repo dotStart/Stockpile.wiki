@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/wiki/LordAkkarin/Stockpile/logo.svg|alt="Stockpile Logo"|height=210px|width=210px]]
+[[https://raw.githubusercontent.com/wiki/LordAkkarin/Stockpile/logo.png|alt="Stockpile Logo"|height=210px|width=210px]]
 
 Mojang API Caching
 ==================
