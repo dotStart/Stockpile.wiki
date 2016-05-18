@@ -5,8 +5,8 @@ Resources
 ---------
 
 * [API Specification](Specification)
-* [Configuration Guide](Configuration-Guide)
-* [Implementations](Implementations)
+* [[Configuration Guide]]
+* [[Implementations]]
 
 Installation
 ------------
