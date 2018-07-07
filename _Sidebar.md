@@ -1,6 +1,6 @@
 [[https://raw.githubusercontent.com/wiki/LordAkkarin/Stockpile/logo.png|alt="Stockpile Logo"|height=210px|width=210px]]
 
-Stockpile v1
+Stockpile v2
 ============
 
 - [Configuration Guide](Configuration-Guide-v2)
