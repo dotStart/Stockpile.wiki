@@ -1,13 +1,14 @@
 [[https://raw.githubusercontent.com/wiki/LordAkkarin/Stockpile/logo.png|alt="Stockpile Logo"|height=210px|width=210px]]
 
-Mojang API Caching
-==================
+Stockpile
+=========
 
-- [API Specification](Specification)
-- [[Configuration Guide]]
-- [[Implementations]]
+- [Configuration Guide](Configuration-Guide-v2)
+- [Client Libraries](Client-Libraries-v2)
 
-Help
-----
+Stockpile v1
+------------
 
-- [Stockpile on Gitter](https://gitter.im/LordAkkarin/Stockpile)
+- [API Specification](Specification-v1)
+- [Configuration Guide](Configuration-Guide-v1)
+- [Implementations](Implementations-v1)
