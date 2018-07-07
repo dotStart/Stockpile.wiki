@@ -1,3 +1,5 @@
+**!!!DEPRECATED!!!** This page describes the old v1 API which has since been deprecated **!!!DEPRECATED!!!**
+
 This document describes Stockpile's latest version of the HTTP based interface. At the point of writing this is **v1**
 which is available at  the `/v1/` endpoint.
 
