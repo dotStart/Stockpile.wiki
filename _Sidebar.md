@@ -6,7 +6,7 @@ Stockpile
 - [Configuration Guide](Configuration-Guide-v2)
 - [Client Libraries](Client-Libraries-v2)
 
-Stockpile v1
+Stockpile v1 (OLD)
 ------------
 
 - [API Specification](Specification-v1)
