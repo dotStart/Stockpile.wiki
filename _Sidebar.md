@@ -1,9 +1,3 @@
-Stockpile v2
-============
-
-- [Configuration Guide](Configuration-Guide-v2)
-- [Client Libraries](Client-Libraries-v2)
-
 Stockpile v1 (OLD)
 ------------
 
