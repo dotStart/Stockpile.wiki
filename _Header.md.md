@@ -1,0 +1,1 @@
+**DEPRECATION NOTICE:** This page refers to Stockpile v1.0. For information on v2.0, please refer to the [Project Website](https://dotstart.github.io/Stockpile/docs/)
