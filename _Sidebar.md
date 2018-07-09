@@ -1,5 +1,3 @@
-[[https://raw.githubusercontent.com/wiki/LordAkkarin/Stockpile/logo.png|alt="Stockpile Logo"|height=210px|width=210px]]
-
 Stockpile v2
 ============
 
